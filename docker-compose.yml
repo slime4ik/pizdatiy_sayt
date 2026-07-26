@@ -1,0 +1,6 @@
+# Одна статичная страница за nginx. Сервис называется «web», слушает порт 80.
+# В форме djaploy: сервис = web, порт = 80.
+services:
+  web:
+    build: .
+    restart: unless-stopped
